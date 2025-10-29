@@ -1,0 +1,4 @@
+# Create a ship with stocked torpedo stores that never fail
+gt4500,1,0,1,1c
+TORPEDO,ALL  # should have fired from secondery store
+TORPEDO,ALL  # should have tried to fire from both stores but fail 
